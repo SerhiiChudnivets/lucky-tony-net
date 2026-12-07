@@ -1,10 +1,10 @@
 {
   "name": "lucky-tony.net",
   "site_name": "Lucky Tony Casino – No-Wager Free Spins and Rewards",
-  "html_head": "<link rel=\"canonical\" href=\"https://lucky-tony.net/\" />",
+  "html_head": "<meta name=\"google-site-verification\" content=\"va51QjD6WDgG0-mnygr0m9gdrFvHvZFuZlK01g99FB4\" />\n<link rel=\"canonical\" href=\"https://lucky-tony.net/\" />",
   "template": "tupchiy",
   "language_code": "en",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -261,8 +261,8 @@
     }
   ],
   "url": "lucky-tony.net",
-  "_generated_at": "2026-12-07T23:49:20.134Z",
+  "_generated_at": "2026-12-07T23:52:02.844Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-07T23:49:20.847Z",
-  "_deploy_trigger": "urw85p"
+  "_last_deploy": "2026-12-07T23:52:03.519Z",
+  "_deploy_trigger": "8amx2z"
 }
