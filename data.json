@@ -1,0 +1,265 @@
+{
+  "name": "lucky-tony.net",
+  "site_name": "Lucky Tony Casino – No-Wager Free Spins and Rewards",
+  "html_head": "<link rel=\"canonical\" href=\"https://lucky-tony.net/\" />",
+  "template": "tupchiy",
+  "language_code": "en",
+  "allow_indexing": false,
+  "redirect_404s_to_homepage": true,
+  "use_www_version": false,
+  "breadcrumbs": true,
+  "content": "<p></p>",
+  "pages": [],
+  "faq_schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is LuckyTony Casino licensed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The casino is operated by Magic Stones N.V. and licensed by the Curaçao Gaming Authority under licence number OGL/2024/566/0462.\n"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Lucky Tony have a no deposit bonus?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Players who install the app can receive up to 20€, depending on their previous deposits. A deposit of at least 1€ before installation or within 72 hours after it is required.\n"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do free spins from missions work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Complete daily and weekly missions in top games to collect up to 2,500 free spins per week. These free spins have no wagering requirement.\n"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which currency does Lucky Tony Casino use?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "All balances, bonuses and payments are in euros. Available payment methods are shown in the cashier after login.\n"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I play on my phone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can download the Android app or add the PWA to your home screen, and the site also works in any mobile browser. Gambling is for adults only, so please play responsibly and use the self-exclusion tools if you need a break."
+        }
+      }
+    ]
+  },
+  "seo_description": "Lucky Tony Casino: slots, live tables, sports and esports in EUR, no-wager free spins from daily missions, lotteries, tournaments and an app bonus up to 20€.",
+  "redirect_site": null,
+  "hero_title": "WinBeast Casino UK – Slots, Live Games and a £5,000 Welcome Pack",
+  "hero_subtitle": "UNLEASH THE BEAST",
+  "hero_badge": "WinBeast Casino – Rewards Every Week",
+  "cta_text": "Get Bonus",
+  "tagline": "£5,000 + 500 FREE SPINS + £650 FREEBET",
+  "features_list": null,
+  "footer_text": "© 2026. WinBeast Casino. All rights reserved",
+  "popup_text": "£5,000 + 500 FS",
+  "faq_title": "FAQ",
+  "login_text": "Log in",
+  "register_text": "Sign up",
+  "slots_title": "Popular Slots at WinBeast",
+  "bonus_title": "Weekly Promotions and Promo Codes",
+  "get_bonus_btn_text": "Sign Up",
+  "redirect_link": "/play/",
+  "home_name": "Lucky Tony Casino",
+  "subdomains": null,
+  "accent_color": "#e8e8e8",
+  "main_background": "#090319",
+  "secondary_background": "#161126",
+  "button_background": "#8053F6",
+  "button_text_color": "#FFFFFF",
+  "text_color": "#FFFFFF",
+  "color_highlight_text": "#50F299",
+  "color_main_btn_text": "#090319",
+  "cta_background": "#50F299",
+  "logo": null,
+  "popup_logo": null,
+  "main_background_img": null,
+  "header_menu": [
+    {
+      "link": "/play/",
+      "label": "Bonus & Promo Codes",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Slots",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Live Casino",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Sportsbook",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Login",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_menu": [
+    {
+      "link": "/play/",
+      "label": "Promotions",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Loyalty Program",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Withdrawals",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Terms & Conditions",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Responsible Gaming",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_images": [
+    {
+      "link": "/play/",
+      "image": "/uploads/6e4898443d8c7a6d3f85c8c699adf4b8.svg",
+      "image_alt": "visa"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/2333a8386ea6b8af17c8fa8ac44035e2.svg",
+      "image_alt": "mastercard"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/767309a1bb8da0f68e987f277a6ebbf1.webp",
+      "image_alt": "bitcoin"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/bbf15b10671656850b4a6181ada2f5e0.webp",
+      "image_alt": "18+"
+    },
+    {
+      "link": "https://www.gamcare.org.uk/",
+      "image": "/uploads/1bfe3b454cda5ccf482e868ba2dfdc15.webp",
+      "image_alt": "gamcare"
+    }
+  ],
+  "Slots": [
+    {
+      "link": "/play/",
+      "logo": "/uploads/672a04bafac82bac397c4e5bb773a89f.webp",
+      "name": "Big Bass Bonanza",
+      "Name": "Big Bass Bonanza",
+      "logo_alt": "Big Bass Bonanza"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/498dbf89ecad9e8a4c63a2acc87cb117.webp",
+      "name": "Penalty Shoo",
+      "Name": "Penalty Shoo",
+      "logo_alt": "Penalty Shoot"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/031de5e2b6779dfca9f31d5fd9e7cc51.webp",
+      "name": "Razor Shark",
+      "Name": "Razor Shark",
+      "logo_alt": "Razor Shark"
+    },
+    {
+      "link": "/play/",
+      "logo": "/uploads/203c5ede1f8648621ea02951729b852f.webp",
+      "name": "JetX",
+      "Name": "JetX",
+      "logo_alt": "JetX"
+    }
+  ],
+  "Bonuses": [
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    }
+  ],
+  "Reviews": null,
+  "FAQ": [
+    {
+      "answer": "Yes. The casino is operated by Magic Stones N.V. and licensed by the Curaçao Gaming Authority under licence number OGL/2024/566/0462.\n",
+      "question": "Is LuckyTony Casino licensed?"
+    },
+    {
+      "answer": "Players who install the app can receive up to 20€, depending on their previous deposits. A deposit of at least 1€ before installation or within 72 hours after it is required.\n",
+      "question": "Does Lucky Tony have a no deposit bonus?"
+    },
+    {
+      "answer": "Complete daily and weekly missions in top games to collect up to 2,500 free spins per week. These free spins have no wagering requirement.\n",
+      "question": "How do free spins from missions work?"
+    },
+    {
+      "answer": "All balances, bonuses and payments are in euros. Available payment methods are shown in the cashier after login.\n",
+      "question": "Which currency does Lucky Tony Casino use?"
+    },
+    {
+      "answer": "Yes. You can download the Android app or add the PWA to your home screen, and the site also works in any mobile browser. Gambling is for adults only, so please play responsibly and use the self-exclusion tools if you need a break.",
+      "question": "Can I play on my phone?"
+    }
+  ],
+  "url": "lucky-tony.net",
+  "_generated_at": "2026-12-07T23:24:42.260Z",
+  "_version": "1.0.0",
+  "_last_deploy": "2026-12-07T23:24:46.646Z",
+  "_deploy_trigger": "tnnlkf"
+}
