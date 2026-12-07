@@ -226,13 +226,13 @@
     },
     {
       "link": "/play/",
-      "logo": "/uploads/bonus58.webp",
+      "logo": "/uploads/c3d34f35a05dfb63e29f2e0393c34613.webp",
       "name": "200% Sports Bonus",
       "Name": "200% Sports Bonus"
     },
     {
       "link": "/play/",
-      "logo": "/uploads/c3d34f35a05dfb63e29f2e0393c34613.webp",
+      "logo": "/uploads/bonus61.webp",
       "name": "30 FS for Each Friend",
       "Name": "30 FS for Each Friend"
     }
@@ -261,8 +261,8 @@
     }
   ],
   "url": "lucky-tony.net",
-  "_generated_at": "2026-12-07T23:43:45.619Z",
+  "_generated_at": "2026-12-07T23:49:20.134Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-07T23:43:46.224Z",
-  "_deploy_trigger": "j9vbis3"
+  "_last_deploy": "2026-12-07T23:49:20.847Z",
+  "_deploy_trigger": "urw85p"
 }
